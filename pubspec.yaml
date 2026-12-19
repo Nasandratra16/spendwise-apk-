@@ -1,0 +1,28 @@
+name: spendwise
+description: "SpendWise - Application de gestion et de suivi des dépenses personnelles."
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.14.3
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+  sqflite: any
+  sqflite_common_ffi: any
+  sqflite_common_ffi_web: any
+  path: any
+  crypto: any
+  intl: any
+  shared_preferences: any
+  http: any
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
